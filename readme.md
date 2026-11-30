@@ -145,6 +145,7 @@ Availability depends on the browser version, operating system, GPU, and driver.
 - [Vienna WebGPU Engine](https://github.com/hlavacs/Vienna-WebGPU-Engine) - Educational C++ game engine built on WebGPU, with rendering tutorials and native and browser backends.
 - [Points](https://github.com/Absulit/points) - Generative art library built with WebGPU.
 - [fisheye.js](https://github.com/GyeongHoKim/fisheye.js) - WebGPU compute library for fisheye image and video correction using WebCodecs.
+- [SpriteStudio Player for wgpu](https://github.com/cri-middleware/SSPlayerForWgpu) - Plays SpriteStudio animations with wgpu: in the browser on WebGPU (an npm package and a `<ss-player-webgpu>` element), or natively from Rust, Bevy and C/C++. [SpriteStudio](https://www.webtech.co.jp/eng/spritestudio/) is a 2D animation tool: an artist adds bones, mesh deformation and effects to their own illustrations.
 
 ## AI libraries
 
