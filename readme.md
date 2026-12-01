@@ -142,6 +142,7 @@ Availability depends on the browser version, operating system, GPU, and driver.
 - [ChartGPU](https://github.com/chartgpu/chartgpu) - Interactive charting library using WebGPU for rendering.
 - [vgpu](https://vgpu.sh/) - TypeScript WebGPU library with typed WGSL imports and a shared API for browsers, Node.js, and tests.
 - [RunMat](https://github.com/runmat-org/runmat) - GPU-accelerated numerical computing runtime for MATLAB-syntax programs, with browser execution through WebAssembly and WebGPU.
+- [Deep Engine](https://github.com/fatasia/DeepMonkey-Studio/tree/main/packages/deep-engine) - TypeScript WebGPU renderer for industrial 3D scenes, with a render graph and glTF asset support.
 - [Vienna WebGPU Engine](https://github.com/hlavacs/Vienna-WebGPU-Engine) - Educational C++ game engine built on WebGPU, with rendering tutorials and native and browser backends.
 - [Points](https://github.com/Absulit/points) - Generative art library built with WebGPU.
 - [fisheye.js](https://github.com/GyeongHoKim/fisheye.js) - WebGPU compute library for fisheye image and video correction using WebCodecs.
