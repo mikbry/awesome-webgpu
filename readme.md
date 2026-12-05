@@ -145,6 +145,7 @@ Availability depends on the browser version, operating system, GPU, and driver.
 - [Vienna WebGPU Engine](https://github.com/hlavacs/Vienna-WebGPU-Engine) - Educational C++ game engine built on WebGPU, with rendering tutorials and native and browser backends.
 - [Points](https://github.com/Absulit/points) - Generative art library built with WebGPU.
 - [fisheye.js](https://github.com/GyeongHoKim/fisheye.js) - WebGPU compute library for fisheye image and video correction using WebCodecs.
+- [ThreeNative](https://github.com/ThreeNativeHQ/threenative-engine) - MIT game framework on Three.js WebGPURenderer and TSL, with the same TypeScript source also running in a native C++ host on desktop and Android.
 
 ## AI libraries
 
@@ -198,6 +199,7 @@ Demo compatibility depends on browser support and the features required by each 
 - [RunMat Browser Sandbox](https://runmat.com/sandbox) - Browser playground for MATLAB-syntax numerical programs accelerated with WebGPU.
 - [DoG Studio](https://dougfenstermacher.com/dogpack/) - WebGPU image and video processing demo for configurable Difference-of-Gaussians line art and screentone effects, with [source code](https://github.com/dpfens/dogpack).
 - [Points examples](https://absulit.github.io/points/examples/index.html) - Generative art demos covering particles, render passes, and other WebGPU techniques.
+- [Midway: Open Pacific](https://midway.threenative.com/) - Flight combat game over the Pacific, built with ThreeNative on WebGPU, with a native desktop build of the same source - [Repository](https://github.com/ThreeNativeHQ/threenative-sandbox/tree/main/midway-open-pacific)
 
 ## Videos
 
