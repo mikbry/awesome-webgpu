@@ -198,6 +198,7 @@ Demo compatibility depends on browser support and the features required by each 
 - [RunMat Browser Sandbox](https://runmat.com/sandbox) - Browser playground for MATLAB-syntax numerical programs accelerated with WebGPU.
 - [DoG Studio](https://dougfenstermacher.com/dogpack/) - WebGPU image and video processing demo for configurable Difference-of-Gaussians line art and screentone effects, with [source code](https://github.com/dpfens/dogpack).
 - [Points examples](https://absulit.github.io/points/examples/index.html) - Generative art demos covering particles, render passes, and other WebGPU techniques.
+- [BumbleBeam Puzzle benchmark](https://puzzle.bumblebeam.org/bench) - Bitcoin key search in WGSL compute shaders (secp256k1, SHA-256, RIPEMD-160): measures the keys per second a GPU checks, and powers a shared browser search of the Bitcoin puzzle - [Repository](https://github.com/profinch/bumblebeam/tree/main/bitcoin/puzzle)
 
 ## Videos
 
