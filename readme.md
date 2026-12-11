@@ -145,6 +145,7 @@ Availability depends on the browser version, operating system, GPU, and driver.
 - [Vienna WebGPU Engine](https://github.com/hlavacs/Vienna-WebGPU-Engine) - Educational C++ game engine built on WebGPU, with rendering tutorials and native and browser backends.
 - [Points](https://github.com/Absulit/points) - Generative art library built with WebGPU.
 - [fisheye.js](https://github.com/GyeongHoKim/fisheye.js) - WebGPU compute library for fisheye image and video correction using WebCodecs.
+- [Parallax](https://github.com/xuckless/parallax) - Rust UI framework built on GPUI: the same app runs in the browser on WebGPU (WebGL2 fallback), on desktop and on mobile, with custom WGSL shaders.
 
 ## AI libraries
 
