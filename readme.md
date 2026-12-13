@@ -139,6 +139,7 @@ Availability depends on the browser version, operating system, GPU, and driver.
 - [WebGpGpu.ts](https://github.com/eddow/webgpgpu) - A WebGPU framework to access compute shaders, browser or server-side, without the steep learning curve.
 - [spark.js](https://ludicon.com/sparkjs/) - A real-time GPU texture compression library for WebGPU.
 - [zephyr3d](https://zephyr3d.org/) - A TypeScript-based 3D rendering engine with WebGPU/WebGL support.
+- [Terra](https://github.com/RealityFork/terra) - TypeScript 3D engine for WebGPU with automatic batching, GPU culling and screen-space level of detail.
 - [ChartGPU](https://github.com/chartgpu/chartgpu) - Interactive charting library using WebGPU for rendering.
 - [vgpu](https://vgpu.sh/) - TypeScript WebGPU library with typed WGSL imports and a shared API for browsers, Node.js, and tests.
 - [RunMat](https://github.com/runmat-org/runmat) - GPU-accelerated numerical computing runtime for MATLAB-syntax programs, with browser execution through WebAssembly and WebGPU.
