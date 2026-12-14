@@ -145,6 +145,7 @@ Availability depends on the browser version, operating system, GPU, and driver.
 - [Vienna WebGPU Engine](https://github.com/hlavacs/Vienna-WebGPU-Engine) - Educational C++ game engine built on WebGPU, with rendering tutorials and native and browser backends.
 - [Points](https://github.com/Absulit/points) - Generative art library built with WebGPU.
 - [fisheye.js](https://github.com/GyeongHoKim/fisheye.js) - WebGPU compute library for fisheye image and video correction using WebCodecs.
+- [chasles](https://github.com/FelipeBeltranING/chasles) - TypeScript library for 3D projective geometric algebra: rigid motions as 8-float motors, with WGSL (f32 and f16) and GLSL functions to apply them on the GPU.
 
 ## AI libraries
 
