@@ -198,6 +198,7 @@ Demo compatibility depends on browser support and the features required by each 
 - [RunMat Browser Sandbox](https://runmat.com/sandbox) - Browser playground for MATLAB-syntax numerical programs accelerated with WebGPU.
 - [DoG Studio](https://dougfenstermacher.com/dogpack/) - WebGPU image and video processing demo for configurable Difference-of-Gaussians line art and screentone effects, with [source code](https://github.com/dpfens/dogpack).
 - [Points examples](https://absulit.github.io/points/examples/index.html) - Generative art demos covering particles, render passes, and other WebGPU techniques.
+- [CHRIST IS ASCii](https://christ-is-ascii.pages.dev/) - Real-time WebGPU micrographic ASCII and 2D Navier-Stokes / Hybrid PIC-FLIP fluid physics studio with 4-scale cascading curl noise, 8 glyph atlases, 5 dithers, and telephoto 3D depth relief, with [source code](https://github.com/ovco/christ-is-ascii).
 
 ## Videos
 
