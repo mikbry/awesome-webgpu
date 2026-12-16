@@ -145,6 +145,7 @@ Availability depends on the browser version, operating system, GPU, and driver.
 - [Vienna WebGPU Engine](https://github.com/hlavacs/Vienna-WebGPU-Engine) - Educational C++ game engine built on WebGPU, with rendering tutorials and native and browser backends.
 - [Points](https://github.com/Absulit/points) - Generative art library built with WebGPU.
 - [fisheye.js](https://github.com/GyeongHoKim/fisheye.js) - WebGPU compute library for fisheye image and video correction using WebCodecs.
+- [vamp-mimo-gpu](https://github.com/SaloQT/vamp-mimo-gpu) - Cross-vendor Rust and WGSL (wgpu) 5G NR GPU PHY compute library for 3GPP QC-LDPC, Soft-Output MIMO, and OFDM channel estimation with C ABI, Python/Sionna, and GNU Radio bindings.
 
 ## AI libraries
 
