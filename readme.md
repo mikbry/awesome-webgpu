@@ -198,6 +198,7 @@ Demo compatibility depends on browser support and the features required by each 
 - [RunMat Browser Sandbox](https://runmat.com/sandbox) - Browser playground for MATLAB-syntax numerical programs accelerated with WebGPU.
 - [DoG Studio](https://dougfenstermacher.com/dogpack/) - WebGPU image and video processing demo for configurable Difference-of-Gaussians line art and screentone effects, with [source code](https://github.com/dpfens/dogpack).
 - [Points examples](https://absulit.github.io/points/examples/index.html) - Generative art demos covering particles, render passes, and other WebGPU techniques.
+- [ShramkoGSFPV](https://gsfpv.flyreelstudio.eu) - Open-source FPV drone simulator that flies a quadcopter through 3D Gaussian Splatting scans in the browser, built on PlayCanvas with WebGPU - [Repository](https://github.com/AndriiShramko/ShramkoGSFPV)
 
 ## Videos
 
