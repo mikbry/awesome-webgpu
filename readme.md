@@ -145,6 +145,7 @@ Availability depends on the browser version, operating system, GPU, and driver.
 - [Vienna WebGPU Engine](https://github.com/hlavacs/Vienna-WebGPU-Engine) - Educational C++ game engine built on WebGPU, with rendering tutorials and native and browser backends.
 - [Points](https://github.com/Absulit/points) - Generative art library built with WebGPU.
 - [fisheye.js](https://github.com/GyeongHoKim/fisheye.js) - WebGPU compute library for fisheye image and video correction using WebCodecs.
+- [WeedJS (Web Engine for Enhanced Dynamics)](https://github.com/brotochola/Web-Engine-for-Enhanced-Dynamics) - Multithreaded 2D game engine with WebGPU and WebGL renderers, WebGPU compute layers in WGSL, and Box2D 3 on WebAssembly threads.
 
 ## AI libraries
 
