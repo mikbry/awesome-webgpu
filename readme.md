@@ -198,6 +198,7 @@ Demo compatibility depends on browser support and the features required by each 
 - [RunMat Browser Sandbox](https://runmat.com/sandbox) - Browser playground for MATLAB-syntax numerical programs accelerated with WebGPU.
 - [DoG Studio](https://dougfenstermacher.com/dogpack/) - WebGPU image and video processing demo for configurable Difference-of-Gaussians line art and screentone effects, with [source code](https://github.com/dpfens/dogpack).
 - [Points examples](https://absulit.github.io/points/examples/index.html) - Generative art demos covering particles, render passes, and other WebGPU techniques.
+- [Live2D WebGPU Interactive Showcase](https://ai-purplemaple.com/live2d.html) - Browser-native WebGPU `.k2d` character showcase with real-time 3D lighting, hair physics, webcam face tracking, and transparent OBS Studio browser-source mode.
 
 ## Videos
 
