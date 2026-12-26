@@ -146,6 +146,7 @@ Availability depends on the browser version, operating system, GPU, and driver.
 - [Points](https://github.com/Absulit/points) - Generative art library built with WebGPU.
 - [fisheye.js](https://github.com/GyeongHoKim/fisheye.js) - WebGPU compute library for fisheye image and video correction using WebCodecs.
 
+- [gpu-curtains](https://github.com/martinlaxenaire/gpu-curtains) - 3D WebGPU rendering engine that can map 3D objects to DOM elements and synchronize their position, sizing and scale.
 ## AI libraries
 
 - [WebLLM](https://webllm.mlc.ai/) - Browser language-model inference engine accelerated with WebGPU.
