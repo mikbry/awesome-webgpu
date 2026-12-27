@@ -198,6 +198,7 @@ Demo compatibility depends on browser support and the features required by each 
 - [RunMat Browser Sandbox](https://runmat.com/sandbox) - Browser playground for MATLAB-syntax numerical programs accelerated with WebGPU.
 - [DoG Studio](https://dougfenstermacher.com/dogpack/) - WebGPU image and video processing demo for configurable Difference-of-Gaussians line art and screentone effects, with [source code](https://github.com/dpfens/dogpack).
 - [Points examples](https://absulit.github.io/points/examples/index.html) - Generative art demos covering particles, render passes, and other WebGPU techniques.
+- [Dream Crafter](https://huggingface.co/spaces/Divi19/dream-crafter) - Playable 8M diffusion world model of Craftax-Classic running live in the browser via ONNX Runtime Web and WebGPU, with [source code](https://github.com/Divi19/dream-crafter) and [weights](https://huggingface.co/Divi19/dream-crafter).
 
 ## Videos
 
