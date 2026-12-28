@@ -49,6 +49,7 @@ WebGPU is a [W3C](https://www.w3.org/) API for modern 3D graphics and GPU comput
 - [Shadeup](https://shadeup.dev/) - Language/website that makes experimenting with WebGPU easier.
 - [Tour of WGSL](https://google.github.io/tour-of-wgsl/) - A quick introduction to the WebGPU Shading Language.
 - [WebGPU Experts Blog](https://www.webgpuexperts.com/blog) - News and articles about WebGPU.
+- [Scribbler](https://scribbler.live) - Browser JavaScript notebook for running WebGPU and in-browser LLM experiments - [Repository](https://github.com/gopi-suvanam/scribbler)
 
 ## Browser support
 
