@@ -49,7 +49,6 @@ WebGPU is a [W3C](https://www.w3.org/) API for modern 3D graphics and GPU comput
 - [Shadeup](https://shadeup.dev/) - Language/website that makes experimenting with WebGPU easier.
 - [Tour of WGSL](https://google.github.io/tour-of-wgsl/) - A quick introduction to the WebGPU Shading Language.
 - [WebGPU Experts Blog](https://www.webgpuexperts.com/blog) - News and articles about WebGPU.
-- [Scribbler](https://scribbler.live) - Browser JavaScript notebook for running WebGPU and in-browser LLM experiments - [Repository](https://github.com/gopi-suvanam/scribbler)
 
 ## Browser support
 
@@ -199,6 +198,7 @@ Demo compatibility depends on browser support and the features required by each 
 - [RunMat Browser Sandbox](https://runmat.com/sandbox) - Browser playground for MATLAB-syntax numerical programs accelerated with WebGPU.
 - [DoG Studio](https://dougfenstermacher.com/dogpack/) - WebGPU image and video processing demo for configurable Difference-of-Gaussians line art and screentone effects, with [source code](https://github.com/dpfens/dogpack).
 - [Points examples](https://absulit.github.io/points/examples/index.html) - Generative art demos covering particles, render passes, and other WebGPU techniques.
+- [Scribbler WebGPU compute notebook](https://scribbler.live/webgpu-examples.html) - A runnable notebook that dispatches a WGSL compute shader from the page and reads the result back - [Repository](https://github.com/gopi-suvanam/scribbler)
 
 ## Videos
 
