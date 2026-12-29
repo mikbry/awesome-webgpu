@@ -199,6 +199,8 @@ Demo compatibility depends on browser support and the features required by each 
 - [DoG Studio](https://dougfenstermacher.com/dogpack/) - WebGPU image and video processing demo for configurable Difference-of-Gaussians line art and screentone effects, with [source code](https://github.com/dpfens/dogpack).
 - [Points examples](https://absulit.github.io/points/examples/index.html) - Generative art demos covering particles, render passes, and other WebGPU techniques.
 
+- [Aftershock](https://aftershockgame.org/) - Interactive 3D structural and voxel destruction sandbox running on WebGPU in the browser.
+
 ## Videos
 
 - [WebGL to WebGPU (playlist)](https://www.youtube.com/playlist?list=PLMinhigDWz6f5Nm_GYGREYnaf9mzoNdjX) - By [SketchpunkLabs](https://www.youtube.com/c/SketchpunkLabs)
