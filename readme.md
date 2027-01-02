@@ -198,6 +198,7 @@ Demo compatibility depends on browser support and the features required by each 
 - [RunMat Browser Sandbox](https://runmat.com/sandbox) - Browser playground for MATLAB-syntax numerical programs accelerated with WebGPU.
 - [DoG Studio](https://dougfenstermacher.com/dogpack/) - WebGPU image and video processing demo for configurable Difference-of-Gaussians line art and screentone effects, with [source code](https://github.com/dpfens/dogpack).
 - [Points examples](https://absulit.github.io/points/examples/index.html) - Generative art demos covering particles, render passes, and other WebGPU techniques.
+- [ExamSlice](https://examslice.cc/playground) - Open-source (Apache-2.0) local-first exam paper question splitter & multi-level nester powered by ONNX Runtime Web (WebGPU with WASM fallback) and a 3.35 MB 2D layout-graph transformer - [Repository](https://github.com/examslice/examslice)
 
 ## Videos
 
